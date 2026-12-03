@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Node / Astro / Wrangler
+node_modules/
+.astro/
+.wrangler/
+web/worker-configuration.d.ts
+search/worker-configuration.d.ts
+.dev.vars*
+search/src/vendor/
+search/python_modules/
+# The Python template's lib/ rule above would hide the site's source
+!web/src/lib/
+
+# macOS
+.DS_Store

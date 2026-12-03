@@ -1,0 +1,18 @@
+{
+	"$schema": "./node_modules/wrangler/config-schema.json",
+	"name": "house-listings-search",
+	"main": "src/entry.py",
+	"compatibility_date": "2026-12-03",
+	"compatibility_flags": ["python_workers"],
+	// Not reachable from the internet: only the Astro site calls it, through a service binding.
+	"workers_dev": false,
+	"preview_urls": false,
+	"kv_namespaces": [
+		{
+			// Parsed source pages, cached for 10 minutes.
+			// No id: Wrangler provisions the namespace on first deploy. Local dev uses a local store.
+			"binding": "CACHE"
+		}
+	],
+	"observability": { "enabled": true }
+}

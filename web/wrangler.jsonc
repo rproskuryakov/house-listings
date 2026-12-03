@@ -1,0 +1,13 @@
+{
+	"$schema": "./node_modules/wrangler/config-schema.json",
+	"name": "house-listings-web",
+	"main": "@astrojs/cloudflare/entrypoints/server",
+	"compatibility_date": "2026-12-03",
+	"compatibility_flags": ["nodejs_compat"],
+	"services": [
+		// The Python search Worker in ../search. In local dev, run it with
+		// `uv run pywrangler dev` first; Wrangler connects the two through its dev registry.
+		{ "binding": "SEARCH", "service": "house-listings-search" }
+	],
+	"observability": { "enabled": true }
+}

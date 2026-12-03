@@ -1,0 +1,359 @@
+{
+  "cities": [
+    {
+      "slug": "tbilisi",
+      "name": "Tbilisi",
+      "ssgeId": 95,
+      "districts": [
+        {
+          "id": 1,
+          "name": "Didube-Chugureti",
+          "subdistricts": [
+            {
+              "id": 31,
+              "name": "Chugureti"
+            },
+            {
+              "id": 1,
+              "name": "Didube"
+            },
+            {
+              "id": 28,
+              "name": "Digomi"
+            },
+            {
+              "id": 30,
+              "name": "Svanetis ubani"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Gldani-Nadzaladevi",
+          "subdistricts": [
+            {
+              "id": 32,
+              "name": "Avchala"
+            },
+            {
+              "id": 33,
+              "name": "Gldani"
+            },
+            {
+              "id": 34,
+              "name": "Gldanula"
+            },
+            {
+              "id": 53,
+              "name": "Ivertubani"
+            },
+            {
+              "id": 40,
+              "name": "Mukhiani"
+            },
+            {
+              "id": 41,
+              "name": "Nadzaladevi"
+            },
+            {
+              "id": 42,
+              "name": "Sanzona"
+            },
+            {
+              "id": 37,
+              "name": "Temqa"
+            },
+            {
+              "id": 35,
+              "name": "Zahesi"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "name": "Isani-Samgori",
+          "subdistricts": [
+            {
+              "id": 19,
+              "name": "Afrika"
+            },
+            {
+              "id": 6,
+              "name": "Airport village"
+            },
+            {
+              "id": 10,
+              "name": "Isani"
+            },
+            {
+              "id": 11,
+              "name": "Lilo"
+            },
+            {
+              "id": 13,
+              "name": "Mesame masivi"
+            },
+            {
+              "id": 24,
+              "name": "Navtlugi"
+            },
+            {
+              "id": 14,
+              "name": "Ortachala"
+            },
+            {
+              "id": 17,
+              "name": "Ponichala"
+            },
+            {
+              "id": 16,
+              "name": "Samgori"
+            },
+            {
+              "id": 9,
+              "name": "Varketili"
+            },
+            {
+              "id": 8,
+              "name": "Vazisubani"
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Old Tbilisi",
+          "subdistricts": [
+            {
+              "id": 20,
+              "name": "Abanotubani"
+            },
+            {
+              "id": 21,
+              "name": "Avlabari"
+            },
+            {
+              "id": 22,
+              "name": "Elia"
+            },
+            {
+              "id": 51,
+              "name": "Mtatsminda"
+            },
+            {
+              "id": 52,
+              "name": "Sololaki"
+            },
+            {
+              "id": 23,
+              "name": "Vera"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Vake-Saburtalo",
+          "subdistricts": [
+            {
+              "id": 44,
+              "name": "Bagebi"
+            },
+            {
+              "id": 45,
+              "name": "Didi digomi"
+            },
+            {
+              "id": 46,
+              "name": "Digomi 1 - 9"
+            },
+            {
+              "id": 4,
+              "name": "Digomi village"
+            },
+            {
+              "id": 5,
+              "name": "Districts of Vazha-Pshavela"
+            },
+            {
+              "id": 26,
+              "name": "Lisi lake"
+            },
+            {
+              "id": 2,
+              "name": "Nutsubidze plateau"
+            },
+            {
+              "id": 3,
+              "name": "Saburtalo"
+            },
+            {
+              "id": 47,
+              "name": "Vake"
+            },
+            {
+              "id": 48,
+              "name": "Vashlijvari"
+            },
+            {
+              "id": 49,
+              "name": "Vedzisi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "batumi",
+      "name": "Batumi",
+      "ssgeId": 96,
+      "districts": [
+        {
+          "id": 8,
+          "name": "Districts of Batumi",
+          "subdistricts": [
+            {
+              "id": 58,
+              "name": "Agmashenebeli District"
+            },
+            {
+              "id": 57,
+              "name": "Airport District"
+            },
+            {
+              "id": 59,
+              "name": "Bagrationi District"
+            },
+            {
+              "id": 60,
+              "name": "Boni-Gorodok District"
+            },
+            {
+              "id": 66,
+              "name": "Javakhishvili District"
+            },
+            {
+              "id": 62,
+              "name": "Kakhaberi District"
+            },
+            {
+              "id": 65,
+              "name": "Khimshiashvili District"
+            },
+            {
+              "id": 90,
+              "name": "Makhinjauri"
+            },
+            {
+              "id": 64,
+              "name": "Old Batumi District"
+            },
+            {
+              "id": 91,
+              "name": "Pivzaod district"
+            },
+            {
+              "id": 63,
+              "name": "Rustaveli District"
+            },
+            {
+              "id": 61,
+              "name": "Tamar Settlement"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kutaisi",
+      "name": "Kutaisi",
+      "ssgeId": 97,
+      "districts": [
+        {
+          "id": 9,
+          "name": "Districts of Kutaisi",
+          "subdistricts": [
+            {
+              "id": 70,
+              "name": "Aghmashenebeli Settlement"
+            },
+            {
+              "id": 69,
+              "name": "Asatiani Settlement"
+            },
+            {
+              "id": 67,
+              "name": "Avangardi Settlement"
+            },
+            {
+              "id": 68,
+              "name": "Avtokarkhana Settlement"
+            },
+            {
+              "id": 71,
+              "name": "Balakhvani"
+            },
+            {
+              "id": 72,
+              "name": "Bzholebi"
+            },
+            {
+              "id": 87,
+              "name": "Chavchavadze settlement"
+            },
+            {
+              "id": 88,
+              "name": "Choma"
+            },
+            {
+              "id": 73,
+              "name": "Gabashvili Hill"
+            },
+            {
+              "id": 74,
+              "name": "Gora Sakuslia"
+            },
+            {
+              "id": 86,
+              "name": "Kronika"
+            },
+            {
+              "id": 78,
+              "name": "Mefesutubani"
+            },
+            {
+              "id": 79,
+              "name": "Mtsvanekvavila"
+            },
+            {
+              "id": 80,
+              "name": "Nikea Settlement"
+            },
+            {
+              "id": 81,
+              "name": "Ninotsminda"
+            },
+            {
+              "id": 83,
+              "name": "Safichkhia"
+            },
+            {
+              "id": 84,
+              "name": "Saghoria"
+            },
+            {
+              "id": 85,
+              "name": "Ukimerioni"
+            },
+            {
+              "id": 76,
+              "name": "Vakisubani"
+            },
+            {
+              "id": 77,
+              "name": "Zastava"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
